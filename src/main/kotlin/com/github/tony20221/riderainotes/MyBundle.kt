@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.tony20221.riderainotes
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
